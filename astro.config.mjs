@@ -18,7 +18,7 @@ export default defineConfig({
 			noExternal: ["astro", "@astrojs/image"],
 		},
 	},
-	site: 'https://vijiatjack.github.io',
-  	base: '/nookoffice'
+	site: 'https://hv223sonic-png.github.io',
+base: '/offic'
 });
 
